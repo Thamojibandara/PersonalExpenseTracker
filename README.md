@@ -2,9 +2,14 @@
 
 A desktop app to record income and expenses, built with Python, Tkinter and SQLite.
 
+
 ## Features
-- Add income and expense records by category
-- View total income, expenses and balance
+- Dark dashboard with income, expense and balance cards
+- Donut, bar and area charts (Matplotlib)
+- Add, search and delete transactions
+- Filter by month
+- Category summary and calendar view
+- Monthly spending limit with a warning popup
 
 ## How to run (Windows)
     python -m venv venv
