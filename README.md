@@ -16,3 +16,5 @@ A desktop app to record income and expenses, built with Python, Tkinter and SQLi
     venv\Scripts\activate
     pip install -r requirements.txt
     python main.py
+    ![Dashboard](screenshot.png)
+    
